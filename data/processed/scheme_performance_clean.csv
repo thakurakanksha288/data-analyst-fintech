@@ -1,0 +1,91 @@
+amfi_code,scheme_name,period,return_pct,return_anomaly_flag,expense_ratio,expense_ratio_valid
+100001,ABC Mutual Fund Equity Fund - Plan A,1M,-11.18,False,2.346,True
+100001,ABC Mutual Fund Equity Fund - Plan A,3M,-11.51,False,1.692,True
+100001,ABC Mutual Fund Equity Fund - Plan A,6M,-2.61,False,0.768,True
+100001,ABC Mutual Fund Equity Fund - Plan A,1Y,34.54,False,2.283,True
+100001,ABC Mutual Fund Equity Fund - Plan A,3Y,26.85,False,1.737,True
+100001,ABC Mutual Fund Equity Fund - Plan A,5Y,28.55,False,1.954,True
+100002,Bluechip AMC Debt Fund - Plan B,1M,32.31,False,0.88,True
+100002,Bluechip AMC Debt Fund - Plan B,3M,14.77,False,2.086,True
+100002,Bluechip AMC Debt Fund - Plan B,6M,4.65,False,2.645,False
+100002,Bluechip AMC Debt Fund - Plan B,1Y,33.99,False,1.507,True
+100002,Bluechip AMC Debt Fund - Plan B,3Y,4.53,False,1.442,True
+100002,Bluechip AMC Debt Fund - Plan B,5Y,27.64,False,1.954,True
+100003,ABC Mutual Fund Index Fund - Plan C,1M,-12.76,False,1.649,True
+100003,ABC Mutual Fund Index Fund - Plan C,3M,-14.13,False,2.347,True
+100003,ABC Mutual Fund Index Fund - Plan C,6M,1.42,False,1.442,True
+100003,ABC Mutual Fund Index Fund - Plan C,1Y,24.93,False,0.187,True
+100003,ABC Mutual Fund Index Fund - Plan C,3Y,-7.07,False,1.224,True
+100003,ABC Mutual Fund Index Fund - Plan C,5Y,-3.5,False,1.047,True
+100004,ABC Mutual Fund Equity Fund - Plan D,1M,34.91,False,2.485,True
+100004,ABC Mutual Fund Equity Fund - Plan D,3M,29.2,False,2.814,False
+100004,ABC Mutual Fund Equity Fund - Plan D,6M,2.05,False,0.926,True
+100004,ABC Mutual Fund Equity Fund - Plan D,1Y,-3.3,False,2.499,True
+100004,ABC Mutual Fund Equity Fund - Plan D,3Y,18.98,False,0.747,True
+100004,ABC Mutual Fund Equity Fund - Plan D,5Y,3.85,False,1.545,True
+100005,Prime Asset Mgmt Index Fund - Plan E,1M,11.41,False,2.672,False
+100005,Prime Asset Mgmt Index Fund - Plan E,3M,4.03,False,2.73,False
+100005,Prime Asset Mgmt Index Fund - Plan E,6M,7.07,False,2.252,True
+100005,Prime Asset Mgmt Index Fund - Plan E,1Y,31.51,False,2.727,False
+100005,Prime Asset Mgmt Index Fund - Plan E,3Y,-12.15,False,0.657,True
+100005,Prime Asset Mgmt Index Fund - Plan E,5Y,8.85,False,1.323,True
+100006,Bluechip AMC Index Fund - Plan F,1M,17.04,False,2.837,False
+100006,Bluechip AMC Index Fund - Plan F,3M,-9.38,False,1.383,True
+100006,Bluechip AMC Index Fund - Plan F,6M,-5.38,False,2.688,False
+100006,Bluechip AMC Index Fund - Plan F,1Y,33.23,False,1.462,True
+100006,Bluechip AMC Index Fund - Plan F,3Y,-9.8,False,2.367,True
+100006,Bluechip AMC Index Fund - Plan F,5Y,19.86,False,1.096,True
+100007,Zenith MF Index Fund - Plan G,1M,29.37,False,2.929,False
+100007,Zenith MF Index Fund - Plan G,3M,12.89,False,1.719,True
+100007,Zenith MF Index Fund - Plan G,6M,-0.12,False,1.774,True
+100007,Zenith MF Index Fund - Plan G,1Y,6.98,False,0.941,True
+100007,Zenith MF Index Fund - Plan G,3Y,-11.64,False,0.795,True
+100007,Zenith MF Index Fund - Plan G,5Y,-5.11,False,1.649,True
+100008,Bluechip AMC ELSS Fund - Plan H,1M,15.08,False,1.845,True
+100008,Bluechip AMC ELSS Fund - Plan H,3M,4.41,False,1.293,True
+100008,Bluechip AMC ELSS Fund - Plan H,6M,26.71,False,1.455,True
+100008,Bluechip AMC ELSS Fund - Plan H,1Y,34.39,False,1.347,True
+100008,Bluechip AMC ELSS Fund - Plan H,3Y,17.48,False,0.199,True
+100008,Bluechip AMC ELSS Fund - Plan H,5Y,17.67,False,2.562,False
+100009,Bluechip AMC Debt Fund - Plan I,1M,32.12,False,2.992,False
+100009,Bluechip AMC Debt Fund - Plan I,3M,-0.89,False,1.747,True
+100009,Bluechip AMC Debt Fund - Plan I,6M,7.54,False,1.713,True
+100009,Bluechip AMC Debt Fund - Plan I,1Y,-7.13,False,2.576,False
+100009,Bluechip AMC Debt Fund - Plan I,3Y,30.48,False,1.377,True
+100009,Bluechip AMC Debt Fund - Plan I,5Y,-0.98,False,0.465,True
+100010,ABC Mutual Fund ELSS Fund - Plan J,1M,19.19,False,0.971,True
+100010,ABC Mutual Fund ELSS Fund - Plan J,3M,30.48,False,2.029,True
+100010,ABC Mutual Fund ELSS Fund - Plan J,6M,17.28,False,1.7,True
+100010,ABC Mutual Fund ELSS Fund - Plan J,1Y,-12.71,False,2.799,False
+100010,ABC Mutual Fund ELSS Fund - Plan J,3Y,16.4,False,2.982,False
+100010,ABC Mutual Fund ELSS Fund - Plan J,5Y,11.87,False,2.145,True
+100011,Nova Capital Index Fund - Plan K,1M,-12.19,False,1.914,True
+100011,Nova Capital Index Fund - Plan K,3M,23.23,False,2.347,True
+100011,Nova Capital Index Fund - Plan K,6M,23.51,False,0.718,True
+100011,Nova Capital Index Fund - Plan K,1Y,33.77,False,2.986,False
+100011,Nova Capital Index Fund - Plan K,3Y,-11.22,False,2.813,False
+100011,Nova Capital Index Fund - Plan K,5Y,-0.53,False,2.083,True
+100012,Zenith MF Index Fund - Plan L,1M,1.91,False,2.905,False
+100012,Zenith MF Index Fund - Plan L,3M,-9.92,False,1.518,True
+100012,Zenith MF Index Fund - Plan L,6M,6.4,False,1.012,True
+100012,Zenith MF Index Fund - Plan L,1Y,17.28,False,0.437,True
+100012,Zenith MF Index Fund - Plan L,3Y,20.83,False,2.943,False
+100012,Zenith MF Index Fund - Plan L,5Y,25.23,False,2.587,False
+100013,ABC Mutual Fund Index Fund - Plan M,1M,2.98,False,1.008,True
+100013,ABC Mutual Fund Index Fund - Plan M,3M,10.85,False,0.185,True
+100013,ABC Mutual Fund Index Fund - Plan M,6M,32.27,False,0.474,True
+100013,ABC Mutual Fund Index Fund - Plan M,1Y,30.15,False,0.297,True
+100013,ABC Mutual Fund Index Fund - Plan M,3Y,26.13,False,0.498,True
+100013,ABC Mutual Fund Index Fund - Plan M,5Y,-13.09,False,2.172,True
+100014,Nova Capital Index Fund - Plan N,1M,-0.99,False,2.158,True
+100014,Nova Capital Index Fund - Plan N,3M,12.75,False,0.371,True
+100014,Nova Capital Index Fund - Plan N,6M,31.61,False,1.384,True
+100014,Nova Capital Index Fund - Plan N,1Y,21.72,False,1.528,True
+100014,Nova Capital Index Fund - Plan N,3Y,15.22,False,0.943,True
+100014,Nova Capital Index Fund - Plan N,5Y,-4.98,False,1.651,True
+100015,ABC Mutual Fund Debt Fund - Plan O,1M,7.01,False,1.201,True
+100015,ABC Mutual Fund Debt Fund - Plan O,3M,18.63,False,2.087,True
+100015,ABC Mutual Fund Debt Fund - Plan O,6M,-12.7,False,1.049,True
+100015,ABC Mutual Fund Debt Fund - Plan O,1Y,5.59,False,0.336,True
+100015,ABC Mutual Fund Debt Fund - Plan O,3Y,-3.2,False,0.202,True
+100015,ABC Mutual Fund Debt Fund - Plan O,5Y,34.81,False,2.223,True
